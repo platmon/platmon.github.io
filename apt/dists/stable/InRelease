@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: all amd64 arm64 armhf
 Codename: stable
 Components: main
-Date: Wed, 25 Nov 2026 11:18:18 +0000
+Date: Mon, 21 Dec 2026 22:30:09 +0000
 Description: platmon packages from GitHub releases
 Label: platmon
 Origin: platmon
@@ -12,25 +12,25 @@ Suite: stable
 SHA256:
  375e9f96c6e50cd5aa02e49ced71e834be9224a3c96b1a404067929386de839e             8809 main/binary-all/Packages
  b0adc20ff9335407f0cedc80b7b40fff343e76e27318c58042a50909aa7fcb91             2108 main/binary-all/Packages.gz
- 479a3dfddb5227b65f116d7a535b2b55c0abdf24a312efd2c04c2688e19477df            17809 main/binary-amd64/Packages
- 79ca52d77e7f05ab8890800f08a28149e27e623044894984ea806e268e95e451             4009 main/binary-amd64/Packages.gz
- c1598a320f30861c289190c7a32fdc995e47cf50b290e1f11b4f0b19eb45eba7            17809 main/binary-arm64/Packages
- 3661c8c65851dfd4b9d8367e76487e644fcaa19b9dc6dad1ed4a520b8c116457             4011 main/binary-arm64/Packages.gz
- 175e08fc18b52e88622504ccd96a38becd00148979a0205f5e7627461dd58f44            16255 main/binary-armhf/Packages
- cea3225da3da3b81b2e9dd0f385834e35fe7e0b39019d0420b67e8a415e50c52             3728 main/binary-armhf/Packages.gz
+ e4b0a6b1618740af51185981828c5a14f4445d0c0c3b34890dd5200fd1736c47            19736 main/binary-amd64/Packages
+ b076d96aa3861a72dadd40e0fb3edeb31d2d6add1ed392db5a742b77ee246168             4340 main/binary-amd64/Packages.gz
+ c2d298904dad8ee5b30d0f40e92066d37d9324f4075dfb283cc659b578872b1e            19736 main/binary-arm64/Packages
+ 832f571c4b62019ff67a7b4c9927d9f83f231f57f2e568295561ae606adf74e9             4333 main/binary-arm64/Packages.gz
+ 546639f2fde062d7ce31a3350ed0dec118192e068db0239d53012edc6e558fc7            18182 main/binary-armhf/Packages
+ bbc1ff738ad62752fbd793b264e1545b4e8cc8f64346e816ef14c22e11492025             4039 main/binary-armhf/Packages.gz
 SHA512:
  0d1d3aba87ea6989d4f217c45757e47a123a293fd143618738c3a6979dc2d825e67a77b691814419f1f32cd76174ccd49f6a26612685c9a0e40a8276e33c4b18             8809 main/binary-all/Packages
  a0f62794a74bf06f5a782f8cf5f87f9da4512df33eb56912c39066aca8077d3d2f44c9bb76237ce742367e52ddf10fa3bdee8c859a03ddb3f190a669d8db562d             2108 main/binary-all/Packages.gz
- 8a59f186d688a17fbb3acc8bf591645cd5fbd1d7a69ce34533ee263c6408b7fe52a9c45a796a7ed8eb84cc98ace8168a4b13bbaa68b6ecc520b32f22918e1cd9            17809 main/binary-amd64/Packages
- 22029cd5f55a99b997551fe6c6cc1296c169400a61681b82d8270aa8476572fb8d639ee7b5ca2a3e477e312e815821b8d5a9b1324ac9ebd3f667ae7b8705f924             4009 main/binary-amd64/Packages.gz
- 9f61f95ffa7610b0237a0f0b233578516793e5a21eeb3f0c5a3edc81325ea1bf2dc6293d043a53404e0cca5a130f5cf15d6bb93dca940ec7100849a45bad8b0f            17809 main/binary-arm64/Packages
- 0054baea3effb6287edeb7df29cd7c0a5b69efaf56ceee233d492a04ec79176697c1cddf63cba2267038dc9a42a4e885560852abbd78096f5f603262b545c858             4011 main/binary-arm64/Packages.gz
- fa31e6a25b0a09fbde0d08c740a3664ff4d9b6d6ebc105f77d11aff4129c7ad98543b5c1daafd46137b1a93582f45d3bd22ca7dde542c24ca2c297934396099d            16255 main/binary-armhf/Packages
- 5944cb3d5f94212c01d4af10f2127a6a82af7f70699d6dc838fda2e133c45193bffe8e471fdd9232583cf985d0702e6cbf6e3b51ccbf804edc54292bbe3a2b00             3728 main/binary-armhf/Packages.gz
+ 129f1b089ed5af44029f5fbb20ce4e06805c7a4e61e86c907bf93315501394714379dd032d142652faba3bc25b9c85a47a096cfc5d04e359290b7548c42e9d57            19736 main/binary-amd64/Packages
+ d7d97b5735dc213c5ca51b971713bd44a8c9a422bcb39cea3a23f51d56ab71f346052e847d586442f4ea9ffc7349525c11375c5e8f3de90172a7f8306e988134             4340 main/binary-amd64/Packages.gz
+ 9ea2411c6a705b8508dffdbeb44c45b2ea6b974219ae5fa002621507751069a57f5be57e78e9b766442e5cdafddc2b880376a4ea92200ff6489ac26d214eeaa1            19736 main/binary-arm64/Packages
+ a64c0aac00453ad16f98954e668b46793383415606c8d6ab5599c15a4ee1ab65d904534f6bb4d956bf5e32f35ba1169cd4091d220e4c52384b4c1705fca510cb             4333 main/binary-arm64/Packages.gz
+ 30d45e1c95cae7d4d5de7e19ca7c5cb2a5ae9f437a3e115378d159302a5e269a2131c85cfb053cd71157d9fc4ae6ea50fc1295c9f232685040c94b2d76ce2345            18182 main/binary-armhf/Packages
+ 396c33f68b450252f30fc09938db82f2f6bba71710b5f02676ed6f5b42f8d4e1ded760dc5932788ede11d420e0dcfa61cf2c85c5bf1b3a9154f97429deff93dc             4039 main/binary-armhf/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRtQsFKv7lBLzS6S+/zi5u1JqOwxgUCawbD+gAKCRDzi5u1JqOw
-xmIUAQCGHwoRl5oV1Pns+oKADE6+FT/uYUNy3eIymf72Z1m+JgD/dMrRir6dzxHb
-s7SuojDGosBBcvT31n9tmpIVe5FNUQI=
-=LtSz
+iHUEARYKAB0WIQRtQsFKv7lBLzS6S+/zi5u1JqOwxgUCaymocQAKCRDzi5u1JqOw
+xha/AQCw9TJsRDd/suiL1MC4cKHAnjZFZ5z7D9IJhJjFsd2bxQD/S2A9+N4PZjqR
+M4hkFtpX+WqpClhFShH7V5mfAPJmaQU=
+=Qq6U
 -----END PGP SIGNATURE-----
