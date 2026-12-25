@@ -1,7 +1,7 @@
 Architectures: all amd64 arm64 armhf
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 22:30:09 +0000
+Date: Fri, 25 Dec 2026 22:04:24 +0000
 Description: platmon packages from GitHub releases
 Label: platmon
 Origin: platmon
@@ -9,18 +9,18 @@ Suite: stable
 SHA256:
  375e9f96c6e50cd5aa02e49ced71e834be9224a3c96b1a404067929386de839e             8809 main/binary-all/Packages
  b0adc20ff9335407f0cedc80b7b40fff343e76e27318c58042a50909aa7fcb91             2108 main/binary-all/Packages.gz
- e4b0a6b1618740af51185981828c5a14f4445d0c0c3b34890dd5200fd1736c47            19736 main/binary-amd64/Packages
- b076d96aa3861a72dadd40e0fb3edeb31d2d6add1ed392db5a742b77ee246168             4340 main/binary-amd64/Packages.gz
- c2d298904dad8ee5b30d0f40e92066d37d9324f4075dfb283cc659b578872b1e            19736 main/binary-arm64/Packages
- 832f571c4b62019ff67a7b4c9927d9f83f231f57f2e568295561ae606adf74e9             4333 main/binary-arm64/Packages.gz
- 546639f2fde062d7ce31a3350ed0dec118192e068db0239d53012edc6e558fc7            18182 main/binary-armhf/Packages
- bbc1ff738ad62752fbd793b264e1545b4e8cc8f64346e816ef14c22e11492025             4039 main/binary-armhf/Packages.gz
+ d5ab40b77d2217783c9638629f679ac87769232c2e6f35ac2ddef9d8b7e85a17            21663 main/binary-amd64/Packages
+ e5dbc9e119950ea245b49b06683d1c3194856acd477d75c2b1bd23ff5e8de3b8             4634 main/binary-amd64/Packages.gz
+ d15e71f96a12569036c1a4a2035446efe51d245a3c33cadc472832013ea12b10            21663 main/binary-arm64/Packages
+ 1d88d629414a802bdb8195fab2489fd2f8e47d1715277ac2a3b71fd186639ead             4626 main/binary-arm64/Packages.gz
+ d717f34fa2915071799ef43ec9f8e7989d458dc144bb07d73edc91d972c03486            20109 main/binary-armhf/Packages
+ 604d443a3b9c927ce3602e0019dd452034f28087c7e32eee9e4a0ee64713f821             4360 main/binary-armhf/Packages.gz
 SHA512:
  0d1d3aba87ea6989d4f217c45757e47a123a293fd143618738c3a6979dc2d825e67a77b691814419f1f32cd76174ccd49f6a26612685c9a0e40a8276e33c4b18             8809 main/binary-all/Packages
  a0f62794a74bf06f5a782f8cf5f87f9da4512df33eb56912c39066aca8077d3d2f44c9bb76237ce742367e52ddf10fa3bdee8c859a03ddb3f190a669d8db562d             2108 main/binary-all/Packages.gz
- 129f1b089ed5af44029f5fbb20ce4e06805c7a4e61e86c907bf93315501394714379dd032d142652faba3bc25b9c85a47a096cfc5d04e359290b7548c42e9d57            19736 main/binary-amd64/Packages
- d7d97b5735dc213c5ca51b971713bd44a8c9a422bcb39cea3a23f51d56ab71f346052e847d586442f4ea9ffc7349525c11375c5e8f3de90172a7f8306e988134             4340 main/binary-amd64/Packages.gz
- 9ea2411c6a705b8508dffdbeb44c45b2ea6b974219ae5fa002621507751069a57f5be57e78e9b766442e5cdafddc2b880376a4ea92200ff6489ac26d214eeaa1            19736 main/binary-arm64/Packages
- a64c0aac00453ad16f98954e668b46793383415606c8d6ab5599c15a4ee1ab65d904534f6bb4d956bf5e32f35ba1169cd4091d220e4c52384b4c1705fca510cb             4333 main/binary-arm64/Packages.gz
- 30d45e1c95cae7d4d5de7e19ca7c5cb2a5ae9f437a3e115378d159302a5e269a2131c85cfb053cd71157d9fc4ae6ea50fc1295c9f232685040c94b2d76ce2345            18182 main/binary-armhf/Packages
- 396c33f68b450252f30fc09938db82f2f6bba71710b5f02676ed6f5b42f8d4e1ded760dc5932788ede11d420e0dcfa61cf2c85c5bf1b3a9154f97429deff93dc             4039 main/binary-armhf/Packages.gz
+ 76658d47d1fa4d803901b093008019aecd452d9ed8a8ceee6ab358de15b7734f1ec95c93f7c1aeef3b6d39fd674a481490ee81a3a3181dd10f7a8b1993878c89            21663 main/binary-amd64/Packages
+ 45827ef5e4939c37a9c899a1309bc1ca9bdc38a7cd6d7a4609b114a1a6dae297b5facb6880601b4292ed5edc6d7077274d23b46c5bf5812eae82ff5d6d079e23             4634 main/binary-amd64/Packages.gz
+ 79522ea44f5f241ec14fd36282881c1d8b318f2d85ef91f4fd7dcacc78b5ca734f1e22896e76be9c70001e3b6c847026a6292dc46171fa6f7fe35fc3d71fbfdb            21663 main/binary-arm64/Packages
+ 028ab88ece2da4bc846bc4ae0111815d485d1bcf46c74c9c7d8f3a557268ba041afc879da7ad57c3310f3ff16ff601b21004da3311ebe0b7bbaf7a2d189ac9c8             4626 main/binary-arm64/Packages.gz
+ 219ba31f6b765ba455e1a4cbf04d6e7a66ebbe0be5ae3a51c01c7dd6caf18df99d02b4a0a4934adca4774ab1bffc438f4f353cca081bb0cd1d89600352dba6f7            20109 main/binary-armhf/Packages
+ 38ec60077ba9a6960efd5d4c870e43c0d7d1862f73298523b529c1f612eafe7f845ea7ceb5492b0583a24447f345b67ef6b12149a9c4ebf53224c5e46da09481             4360 main/binary-armhf/Packages.gz
