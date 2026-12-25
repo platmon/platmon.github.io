@@ -54,10 +54,10 @@ platmon-hub --version
 ## 시작하기
 
 1. 모니터링할 장치에 [platmon을 설치](https://github.com/platmon/platmon/blob/main/docs/guides/getting-started.md)합니다.
-2. 터미널에서 `platmon`을 실행하거나 브라우저로 `http://<장치 주소>:9797`에 접속합니다.
+2. 터미널에서 `platmon`을 실행하거나 장치의 브라우저로 `http://127.0.0.1:9797`에 접속합니다.
 3. 여러 장치를 함께 보려면 [platmon-hub를 실행하고 Agent를 등록](https://github.com/platmon/platmon-hub/blob/main/docs/guides/setup.md)합니다.
 
-Linux에서 Agent의 HTTP 서비스는 기본적으로 인증 없이 모든 IPv4 인터페이스(`0.0.0.0:9797`)에서 수신합니다. Windows 패키지는 `127.0.0.1`에서만 수신합니다. 신뢰할 수 있는 네트워크에서 운영하거나 바인딩 주소를 제한하세요. Hub는 기본적으로 `127.0.0.1:9787`에서 시작합니다.
+Agent의 HTTP 서비스는 1.13.0부터 기본적으로 장치 자신에게만(`127.0.0.1:9797`) 응답합니다. 다른 컴퓨터의 Hub나 브라우저에서 읽으려면 장치에서 `sudo platmon set hub <그 컴퓨터의 주소>`를 실행합니다. 인증은 없으므로 신뢰하는 컴퓨터만 허용하세요. Hub는 기본적으로 `127.0.0.1:9787`에서 시작합니다.
 
 ## 문서와 소스
 
